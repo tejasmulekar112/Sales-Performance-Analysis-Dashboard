@@ -1,0 +1,6 @@
+{
+  "name": "Sales Performance Analysis Dashboard",
+  "description": "Step-by-step Data Analytics portfolio workbench for building an end-to-end Sales Performance Analysis Dashboard with Python, SQL, Excel, and Power BI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
